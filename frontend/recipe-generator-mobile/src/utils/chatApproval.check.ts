@@ -4,7 +4,7 @@
  * arguments wrong, they approve something other than what they were shown, which is worse
  * than having no approval step at all.
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/utils/chatApproval.check.ts --outDir /tmp/cap --module commonjs \

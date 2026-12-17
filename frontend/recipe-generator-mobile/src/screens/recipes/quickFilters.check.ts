@@ -1,5 +1,5 @@
 /**
- * Self-check for the library's quick filters. No test runner in this repo (see `AGENT.md`):
+ * Self-check for the library's quick filters. No test runner in this repo (see `AGENTS.md`):
  *
  *   npx tsc src/screens/recipes/quickFilters.check.ts --outDir /tmp/qf --module commonjs \
  *     --target es2019 --moduleResolution node --skipLibCheck ; node /tmp/qf/screens/recipes/quickFilters.check.js

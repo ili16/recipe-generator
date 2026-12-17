@@ -2,7 +2,7 @@
  * Self-check for `pickerRows` — the ordering that decides whether "Add a meal → Breakfast"
  * shows you breakfasts or shows you drinks and dinners (BACKLOG 9.9).
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/screens/mealplan/pickerRows.check.ts --outDir /tmp/pr --module commonjs \

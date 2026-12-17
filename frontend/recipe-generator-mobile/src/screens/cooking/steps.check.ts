@@ -3,7 +3,7 @@
  * Get it wrong in the folding direction and two unrelated steps get done at once; get it
  * wrong in the other and the parallelism the model found never reaches the cook.
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/screens/cooking/steps.check.ts --outDir /tmp/sc --module commonjs \

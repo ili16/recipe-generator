@@ -4,7 +4,7 @@
  * an empty string, and a placeholder that appears in one language but not the other (an
  * untranslated `%{count}` silently renders as nothing).
  *
- * No test runner in this repo (see `AGENT.md`), so this is a plain assert script:
+ * No test runner in this repo (see `AGENTS.md`), so this is a plain assert script:
  *
  *   npx tsc src/i18n/catalog.check.ts --outDir /tmp/i18n --module commonjs \
  *     --target es2019 --moduleResolution node --skipLibCheck --resolveJsonModule ; \

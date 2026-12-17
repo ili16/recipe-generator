@@ -4,7 +4,7 @@
  * removal plus one addition, or that calls an untouched recipe changed, is worse than no
  * diff at all.
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/utils/recipeDiff.check.ts --outDir /tmp/rd --module commonjs \

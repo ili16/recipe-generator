@@ -2,7 +2,7 @@
  * Self-check for the pantry's expiry maths (BACKLOG 7.4) — the "use first" flag and the
  * badge both hang off `daysUntil`, and an off-by-one there silently flags the wrong food.
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/utils/pantryExpiry.check.ts --outDir /tmp/pe --module commonjs \

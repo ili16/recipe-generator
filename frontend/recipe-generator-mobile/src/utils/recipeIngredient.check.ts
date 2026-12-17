@@ -3,7 +3,7 @@
  * a numeric quantity scales, a `quantity_text` one never does. "a pinch" must not become
  * "1.5 pinches" on a screen someone is cooking from.
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/utils/recipeIngredient.check.ts --outDir /tmp/ri --module commonjs \

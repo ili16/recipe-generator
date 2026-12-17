@@ -4,7 +4,7 @@
  * and it is noise, forget a clock and it becomes the app that nags, and both look fine in
  * a screenshot.
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/utils/feedbackPrompt.check.ts --outDir /tmp/fp --module commonjs \

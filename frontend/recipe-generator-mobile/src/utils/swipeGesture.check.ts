@@ -4,7 +4,7 @@
  * The one that matters is `shouldClaim`: get it wrong and the pantry list stops scrolling,
  * which is a far worse bug than a swipe that does not fire.
  *
- * No test runner in this repo (see `AGENT.md`), so this is a plain assert script:
+ * No test runner in this repo (see `AGENTS.md`), so this is a plain assert script:
  *
  *   npx tsc src/utils/swipeGesture.check.ts --outDir /tmp/sw --module commonjs \
  *     --target es2019 --moduleResolution node --skipLibCheck ; node /tmp/sw/swipeGesture.check.js
