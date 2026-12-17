@@ -9,6 +9,12 @@ recipes with OpenAI, persists them to PostgreSQL, and authenticates via Keycloak
 For the full API contract, code map, and known constraints see [AGENTS.md](AGENTS.md).
 For where this is headed (agentic tool-calling chat) see [specs/AGENT_CHAT.md](specs/AGENT_CHAT.md).
 
+## Docs
+
+- [Architecture](docs/architecture.md), [data flow](docs/data-flow.md), [UI/UX](docs/ux.md)
+- Decisions: [docs/decisions/](docs/decisions/)
+- Specs: [specs/](specs/)
+
 ## Stack
 
 - **Language:** Go 1.25 (stdlib `net/http`, no framework)
