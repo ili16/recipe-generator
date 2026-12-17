@@ -95,8 +95,13 @@ func Init(ctx context.Context) (shutdown func(context.Context) error, err error)
 	if serviceName == "" {
 		serviceName = "recipe-generator-backend"
 	}
+	project := os.Getenv("PROJECT_NAME")
+	if project == "" {
+		project = "recipe-generator"
+	}
 	res, err := resource.Merge(resource.Default(), resource.NewSchemaless(
 		attribute.String("service.name", serviceName),
+		attribute.String("project", project),
 	))
 	if err != nil {
 		return nil, fmt.Errorf("telemetry: build resource: %w", err)

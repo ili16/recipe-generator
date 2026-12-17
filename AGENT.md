@@ -184,6 +184,7 @@ Optional OpenTelemetry metrics (internal/telemetry):
   OTEL_EXPORTER_OTLP_HEADERS (e.g. Grafana Cloud's `Authorization=Basic ...`) — standard OTel
   env vars, read directly by the exporter.
 - OTEL_SERVICE_NAME (default: recipe-generator-backend)
+- PROJECT_NAME (default: recipe-generator) — the factory's `project` attribute, set on every signal
 - Local stack lives in the sibling `../observability/` folder (otel-collector + Prometheus +
   Grafana), not in this repo's docker-compose.yml: `cd ../observability && docker compose up -d`,
   then run the backend with `OTEL_ENABLED=true OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4318
