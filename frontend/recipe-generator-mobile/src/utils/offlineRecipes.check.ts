@@ -5,7 +5,7 @@
  * phone) and `isOffline` (get it wrong and a server outage tells the cook to check
  * their wifi, or a dead wifi tells them nothing at all).
  *
- * No test runner in this repo (see `AGENT.md`), so this is a plain assert script:
+ * No test runner in this repo (see `AGENTS.md`), so this is a plain assert script:
  *
  *   npx tsc src/utils/offlineRecipes.check.ts --outDir /tmp/or --module commonjs \
  *     --target es2019 --moduleResolution node --skipLibCheck ; node /tmp/or/offlineRecipes.check.js

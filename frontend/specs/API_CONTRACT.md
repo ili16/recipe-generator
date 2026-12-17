@@ -1,6 +1,6 @@
 # Frontend API Contract
 
-Moved out of AGENT.md so it is not loaded every session. Read it before changing `apiService.ts` or a call site.
+Moved out of AGENTS.md so it is not loaded every session. Read it before changing `apiService.ts` or a call site.
 
 `apiService.ts` wraps all backend calls. All paths are relative to `API_BASE_URL`.
 

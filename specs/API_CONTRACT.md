@@ -1,6 +1,6 @@
 # API Contract (Current)
 
-Moved out of AGENT.md so it is not loaded every session. Read it before changing or calling an endpoint.
+Moved out of AGENTS.md so it is not loaded every session. Read it before changing or calling an endpoint.
 
 Base prefix: /api/v1
 

@@ -6,7 +6,7 @@
 Go REST API backend for an AI-powered recipe generator. Generates and refines structured
 recipes with OpenAI, persists them to PostgreSQL, and authenticates via Keycloak OIDC.
 
-For the full API contract, code map, and known constraints see [AGENT.md](AGENT.md).
+For the full API contract, code map, and known constraints see [AGENTS.md](AGENTS.md).
 For where this is headed (agentic tool-calling chat) see [specs/AGENT_CHAT.md](specs/AGENT_CHAT.md).
 
 ## Stack
@@ -44,13 +44,13 @@ The API listens on `:8080`. Override with `PORT`.
 Required: `OPENAI_KEY`, `DB_URL`, `KEYCLOAK_URL`.
 
 Everything else (auth tuning, rate limits, LLM budget caps, OpenTelemetry) is optional and
-documented in [AGENT.md](AGENT.md#required-environment-variables).
+documented in [AGENTS.md](AGENTS.md#required-environment-variables).
 
 ## API
 
 33 routes under `/api/v1`, grouped by auth requirement (public · optional-auth LLM ·
 authenticated · admin). The canonical, up-to-date table lives in
-[AGENT.md](AGENT.md#api-contract-current) — it is kept in sync with `cmd/main.go`'s route
+[AGENTS.md](AGENTS.md#api-contract-current) — it is kept in sync with `cmd/main.go`'s route
 registration and is the one to trust.
 
 ## Development

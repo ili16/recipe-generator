@@ -3,7 +3,7 @@
  * its new recipe_id, usually a turn or two after the card it updates — get this wrong and
  * the thread shows the same recipe twice, one copy still offering to save it.
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/utils/chatArtifacts.check.ts --outDir /tmp/ca --module commonjs \

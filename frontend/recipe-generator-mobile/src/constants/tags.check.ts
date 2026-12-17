@@ -3,7 +3,7 @@
  * in taxonomy order, so a reordering of ALL_TAGS silently changes which meal a recipe
  * claims to be; that is what this pins.
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/constants/tags.check.ts --outDir /tmp/tg --module commonjs \

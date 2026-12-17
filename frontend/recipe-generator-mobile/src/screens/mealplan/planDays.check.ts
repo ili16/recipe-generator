@@ -2,7 +2,7 @@
  * Self-check for `buildWeek` — the only real logic in the planner, and the piece that decides
  * whether a repeated dish reads as deliberate or as a bug.
  *
- * There is no test runner in this repo (see `AGENT.md`), so this is a plain assert script.
+ * There is no test runner in this repo (see `AGENTS.md`), so this is a plain assert script.
  * Run it:
  *
  *   npx tsc src/screens/mealplan/planDays.check.ts --outDir /tmp/pd --module commonjs \

@@ -1,4 +1,4 @@
-# AGENT.md
+# recipe-generator-frontend
 
 Technical reference for the recipe-generator-frontend — **what exists today**. Primary workspace
 for changes is `recipe-generator-mobile/src/`.
@@ -23,7 +23,7 @@ npm run android    # Android emulator / device
 npm run web        # http://localhost:8081
 ```
 
-Backend must be running at `http://localhost:8080/api/v1`. See `recipe-generator/CLAUDE.md`.
+Backend must be running at `http://localhost:8080/api/v1`. See `../AGENTS.md`.
 
 ## Configuration Source of Truth
 
